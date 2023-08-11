@@ -14,7 +14,7 @@ c. What is the sequence number of the TCP SYN segment that is used to initiate t
 connection between the client computer and gaia.cs.umass.edu? What is it in the segment 
 that identifies the segment as a SYN segment? 
 
-![ip3_3](https://github.com/aakashraajkumar/internet-protocol-task4/assets/73184652/c3a0347a-761f-4bf3-946e-82dc05b17ca0)
+![ip3_3](https://github.com/aakashraajkumar/internet-protocol-task4/assets/73184652/24ea392a-2458-40b0-bf41-08c4695c4146)
 
 d.What is the sequence number of the SYNACK segment sent by gaia.cs.umass.edu to the 
 client computer in reply to the SYN? What is the value of the Acknowledgement field in the 
@@ -28,13 +28,17 @@ Note that in order to find the POST command, you’ll need to dig into the packe
 field at the bottom of the Wireshark window, looking for a segment with a “POST” within its 
 DATA field.
 
-![ip3_5](https://github.com/aakashraajkumar/internet-protocol-task4/assets/73184652/3481366b-9ac2-4c1c-8d9a-1a7271e5b6b3)
+![ip3_e](https://github.com/aakashraajkumar/internet-protocol-task4/assets/73184652/f6b113eb-d51e-4fae-b971-66272c8afbb6)
 
 f.Plot the RTT graph using Wireshark.
 
+
 ![ip3_6](https://github.com/aakashraajkumar/internet-protocol-task4/assets/73184652/0ee7f3e4-801a-4f60-a189-e99b73c4ddc7)
 
+
 g.What is the length of each of the first six TCP segments (HTTP POST)? 
+
+
 ![ip3_g](https://github.com/aakashraajkumar/internet-protocol-task4/assets/73184652/8e121096-54b7-4abd-8fd5-e56284fe2175)
 
 ![ip3_g1](https://github.com/aakashraajkumar/internet-protocol-task4/assets/73184652/1e8a10d1-b436-49b2-8981-605025f84434)
@@ -46,4 +50,52 @@ g.What is the length of each of the first six TCP segments (HTTP POST)?
 ![ip3_g4](https://github.com/aakashraajkumar/internet-protocol-task4/assets/73184652/69057847-7f64-48b3-b850-c2d079d7648f)
 
 ![ip3_g5](https://github.com/aakashraajkumar/internet-protocol-task4/assets/73184652/87f728be-c40e-40a1-b9cc-25575d7fe6a7)
+
+h.Are there any retransmitted segments in the trace file? What did you check for (in the trace) 
+in order to answer this question?
+
+There is no re-transmitted packet in the file as no packets were displayed where "tcp.analysis.retransmission" and "tcp.analysis.fast_retransmission" filter was used.
+
+![ip3_h](https://github.com/aakashraajkumar/internet-protocol-task4/assets/73184652/8553c341-3c24-44e5-af0a-0b0147ac54c4)
+
+![ip3_hScreenshot_1](https://github.com/aakashraajkumar/internet-protocol-task4/assets/73184652/708383e9-28d9-490c-bd6e-d9e62ac52613)
+
+
+
+# UDP
+
+j.Select one UDP packet from your trace. From this packet, determine how many fields the 
+are in the UDP header. Name these fields.
+
+![ip3_j](https://github.com/aakashraajkumar/internet-protocol-task4/assets/73184652/baa2b355-52f9-477c-ba56-a6acc8e2135d)
+
+k.By consulting the displayed information in Wireshark’s packet content field for this packet, 
+determine the length (in bytes) of each of the UDP header fields. 
+
+![ip3_k](https://github.com/aakashraajkumar/internet-protocol-task4/assets/73184652/6ab3f8c2-bbe3-43b4-8935-9a9e95eb8d54)
+
+l. The value in the Length field is the length of what? Verify your claim with your captured UDP 
+packet.
+
+![ip3_l](https://github.com/aakashraajkumar/internet-protocol-task4/assets/73184652/5cbce385-ed54-4526-b943-9c08c89db85c)
+
+m.What is the protocol number for UDP? Give your answer in both hexadecimal and decimal 
+notation.
+
+![ip3_m](https://github.com/aakashraajkumar/internet-protocol-task4/assets/73184652/bf3babbf-6585-4031-8a65-d965a7174a4d)
+
+n.Examine a pair of UDP packets in which your host sends the first UDP packet and the second 
+UDP packet is a reply to this first UDP packet. (Hint: for a second packet to be sent in 
+response to a first packet, the sender of the first packet should be the destination of the 
+second packet). Describe the relationship between the port numbers in the two packets.?
+
+The source port of the UDP packet sent by the host is the same as the destination port of the reply packet, and conversely the destination port of the UDP packet sent by the host is the same as the source port of the reply packet.
+
+![ip3_n1](https://github.com/aakashraajkumar/internet-protocol-task4/assets/73184652/95c8f5b2-6f53-415d-a7d6-632bf458322b)
+
+![ip3_n](https://github.com/aakashraajkumar/internet-protocol-task4/assets/73184652/ade70495-075b-4fb1-8d1f-f048910146d5)
+
+
+
+
 
