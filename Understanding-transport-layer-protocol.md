@@ -60,6 +60,9 @@ There is no re-transmitted packet in the file as no packets were displayed where
 
 ![ip3_hScreenshot_1](https://github.com/aakashraajkumar/internet-protocol-task4/assets/73184652/708383e9-28d9-490c-bd6e-d9e62ac52613)
 
+There is no retransmision of packets. This can be concluded by observing the graph which is increasing monotonically.
+
+![retransmission](https://github.com/aakashraajkumar/internet-protocol-task4/assets/73184652/fb48cabc-b918-431b-8d9b-b712543d4ac2)
 
 
 # UDP
