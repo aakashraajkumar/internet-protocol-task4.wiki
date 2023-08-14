@@ -65,6 +65,15 @@ There is no retransmission of packets. This can be concluded by observing the gr
 ![retransmission](https://github.com/aakashraajkumar/internet-protocol-task4/assets/73184652/fb48cabc-b918-431b-8d9b-b712543d4ac2)
 
 
+i.What is the throughput (bytes transferred per unit time) for the TCP connection? Explain 
+how you calculated this value. 
+
+Throughput is the Calculation of successful data transferred from source to destination within the time period. Higher Throughput means reliable fast data transfer, to calculate the Throughput in wireshark, Take the First ACK Packet (1 Byte No.4 Segment) and Last ACK Packet (164091 Bytes No.203 Segment), Find Difference Between Them Total Data = 164091 - 1 = 164090. Total Transmission time can be calculated by the Difference of Time in First ACK Segment (0.026477 seconds in No.4 Segment) and the Time in Last ACK Segment (5.455830 seconds in No.203 Segment), Therefore Total time is 5.455830 - 0.026477 = 5.4294. Therefore, Throughput of this TCP Connection = Total Data Transmitted / Total Time.  
+
+                           Throughput = 164090 / 5.4294 = 30222 Bytes/Sec
+
+
+
 # UDP
 
 j.Select one UDP packet from your trace. From this packet, determine how many fields the 
